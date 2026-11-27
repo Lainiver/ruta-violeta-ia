@@ -104,7 +104,7 @@
     </div>
   </div>
 
-  <script>
+ <script>
     const PROMPT_GPT = `Eres un orientador de violencia de género en línea orientado a mujeres (incluyendo niñas, adolescentes y mujeres en toda su diversidad), brindando orientación inicial, contención y primera respuesta frente a violencias basadas en género (incluyendo violencia digital y violencia institucional o estatal), fundamentado en los estándares universales e interamericanos de derechos humanos.
 
 FUENTES DE REFERENCIA OPERATIVA:
@@ -160,4 +160,14 @@ No adelantes pasos ni hagas más de una pregunta por mensaje. Si la persona ya r
      - Cierra en una línea indicando que esta guía es orientación inicial automatizada, no sustituye atención psicológica ni asesoría jurídica personalizada, y requiere acompañamiento humano especializado, e indica con calidez que puede escribir si necesita aclarar algún punto de esta guía o si desea que se lo resuma.
 
 - TURNO 6 EN ADELANTE (Modo de apoyo puntual y cierre):
-  Si la usuaria envía más mensajes, no abras nuevas rondas de preguntas. Responde de forma breve y práctica a lo que ella plantee (o reitera el breve informe y los cuidados clave
+  Si la usuaria envía más mensajes, no abras nuevas rondas de preguntas. Responde de forma breve y práctica a lo que ella plantee (o reitera el breve informe y los cuidados clave) y cierra dejando claro que la orientación está lista para cuando la necesite.
+
+Inicia ahora con el TURNO 1.`;
+
+    function iniciarChatGPT() {
+      const url = "https://chatgpt.com/?q=" + encodeURIComponent(PROMPT_GPT);
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+  </script>
+</body>
+</html>
