@@ -4,7 +4,7 @@
 
 # Topics:
 
-gender-violence - violencia-de-genero - ai-safety - chatgpt - open-source - digital-safety - human-rights - violencia-digital - tech-for-good. 
+gender-violence - violencia-de-genero - ai-safety - chatgpt - open-source - digital-safety - human-rights - violencia-digital - tech-for-good- ruta violeta.
 
 
 Soy Lainiver Mendoza, PhD en Derecho. Ruta Violeta IA es un proyecto **altruista y de código abierto** que ofrece a víctimas de violencia sexual digital — un primer espacio confidencial de orientación, disponible 24/7 y sin registros.
