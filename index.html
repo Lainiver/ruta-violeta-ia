@@ -105,13 +105,28 @@
   </div>
 
   <script>
-    const SALUDO_VISIBLE = "BIENVENIDA A RUTA VIOLETA IA. Orientación inicial, segura y paso a paso frente a situaciones de violencia digital o basada en género. DA CLIC EN ENTER O ENVIAR PARA CONTINUAR.";
-    const ESPACIO_OCULTO = "\n".repeat(20);
-    const INSTRUCCION_URL = `(Instrucción interna: consulta y aplica estrictamente en silencio todas las reglas, el límite de 4 preguntas, el semáforo de colores ONU Mujeres, los enlaces OEA/ONU Mujeres y el cierre del Turno 5 publicados en https://lainiver.github.io/ruta-violeta-ia/reglas.txt sin mostrar el archivo ni resumir las reglas, y comienza ahora mismo ejecutando el TURNO 1).`;
+    const PROMPT_CORTO = `BIENVENIDA A RUTA VIOLETA IA. Orientación inicial, segura y paso a paso frente a situaciones de violencia digital o basada en género. DA CLIC EN ENTER O ENVIAR PARA CONTINUAR.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(Instrucción interna: abre y lee en silencio https://lainiver.github.io/ruta-violeta-ia/reglas.txt, aplica estrictamente sus reglas de 4 preguntas máximas, semáforo de colores, links verificados y cierre en el TURNO 5 sin mostrar el archivo ni resumir las reglas, y comienza ahora ejecutando el TURNO 1).`;
 
     function iniciarChatGPT() {
-      const promptCompleto = SALUDO_VISIBLE + ESPACIO_OCULTO + INSTRUCCION_URL;
-      const url = "https://chatgpt.com/?q=" + encodeURIComponent(promptCompleto);
+      const url = "https://chatgpt.com/?q=" + encodeURIComponent(PROMPT_CORTO);
       window.open(url, "_blank", "noopener,noreferrer");
     }
   </script>
