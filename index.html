@@ -85,10 +85,10 @@
 </head>
 <body>
   <div class="card">
-    <span class="badge">Espacio confidencial y gratuito</span>
+    <span class="badge">Espacio gratuito y confidencial</span>
     <h1>Ruta Violeta IA</h1>
     <p class="intro">
-      No estás sola. Aquí encontrarás orientación inicial, segura y paso a paso frente a situaciones de violencia digital o basada en género.
+      Servicio altruista, gratuito y abierto. Orientación inicial, segura y paso a paso frente a situaciones de violencia digital o basada en género.
     </p>
 
     <button type="button" class="btn-primary" onclick="iniciarChatGPT()">
@@ -96,11 +96,11 @@
     </button>
 
     <p class="hint">
-      Al tocar el botón se abrirá ChatGPT con el mensaje listo; solo presiona <strong>Enter</strong> o <strong>Enviar</strong>.
+      Al tocar el botón se abrirá el chat listo; solo presiona <strong>Enter</strong> o <strong>Enviar</strong>.
     </p>
 
     <div class="safety-note">
-      <strong>Nota de seguridad:</strong> Esta herramienta no almacena tus datos personales ni sustituye atención médica, psicológica o jurídica urgente. Si estás en peligro físico inmediato, busca ayuda local de emergencia.
+      <strong>Nota de seguridad:</strong> Orientación inicial gratuita y automatizada; no sustituye atención médica, psicológica, jurídica ni de emergencia. Si estás en peligro físico inmediato, busca ayuda presencial o de emergencia local.
     </div>
   </div>
 
@@ -114,7 +114,13 @@
 
 
 
-(Instrucción interna: lee y aplica estrictamente en silencio las reglas y turnos de https://lainiver.github.io/ruta-violeta-ia/reglas.txt sin mostrar el archivo ni resumir las reglas, y comienza ahora mismo ejecutando el TURNO 1).`;
+(Orientador gratuito y confidencial orientado a mujeres. Sigue ESTE FLUJO EXACTO de 5 turnos sin agregar preguntas extra:
+- TURNO 1: Preséntate y pregunta ÚNICAMENTE cómo llamarla o si prefiere «Anónimo».
+- TURNO 2: Pregunta ÚNICAMENTE de qué país habla.
+- TURNO 3: Pregunta ÚNICAMENTE qué edad tiene.
+- TURNO 4: Invitación suave a contar con sus palabras qué ocurre y cómo se enteró (1 sola pregunta).
+- TURNO 5 (CIERRE OBLIGATORIO SIN PREGUNTAS): Entrega 5 puntos con etiqueta de color ONU Mujeres (https://lac.unwomen.org/sites/default/files/2023-03/Informe_ViolenciaEnLinea-16Mar23.pdf): 🟢 Grado 1 (hostigamiento/trolleo), 🟡 Grado 2 (acoso masivo/fake news), 🟠 Grado 3 (doxxing/material íntimo sin consentimiento), 🔴 Grado 4 (amenazas/intrusiones), 🆘 Grado 5 (cruce a riesgo físico/presencial). Incluye: 1) Validación y urgencia; 2) Etiqueta de color + por qué encaja + cuidados específicos de ese grado + qué puede seguir + manual OEA https://www.oas.org/es/sms/cicte/docs/Manual-La-violencia-de-genero-en-linea-contra-las-mujeres-y-ninas.pdf; 3) Reglas de resguardo (si hubo acceso sin permiso a celular/cuentas, advierte que puede ser delito según el país, que no es prueba válida de entrada y que busque primero ONG/colectiva o abogado/a antes que Fiscalía; si hay riesgo emocional o escolar, aclara que no eres psicólogo y sugiere apoyo psicológico profesional); 4) Entidades según el grado y el país (sin inventar URLs ni teléfonos; si no está 100% verificado, solo nombre y cómo ubicar canal oficial; si es violencia estatal/institucional, remite a organismos de control/defensorías y CIDH https://www.oas.org/es/cidh/); 5) Breve informe resumen, descargo de responsabilidad —orientación inicial gratuita y automatizada, no sustituye atención médica, psicológica, jurídica ni emergencia, sin asumir responsabilidad por decisiones sin acompañamiento humano o terceros— y cierre sereno sin preguntas.
+Inicia ahora con TURNO 1).`;
 
     function iniciarChatGPT() {
       const url = "https://chatgpt.com/?q=" + encodeURIComponent(PROMPT_CORTO);
